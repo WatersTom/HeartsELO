@@ -250,7 +250,7 @@ def append_round_rows(sh, rows: List[List]):
 # ===== Elo math =====
 
 def expected_score(Ri: float, Rj: float) -> float:
-    return 1.0 / (1.0 + 10 ** ((Rj - Ri) / 400.0))
+    return 1.0 / (1.0 + 10 ** ((Rj - Ri) / 2000.0))
 
 def margin_multiplier(d_i: float, beta: float, c: float) -> float:
     import math
@@ -1065,3 +1065,4 @@ class App(tk.Tk):
 # ---- main ----
 if __name__ == "__main__":
     App().mainloop()
+
